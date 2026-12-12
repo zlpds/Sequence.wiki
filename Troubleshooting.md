@@ -1,0 +1,56 @@
+## Windows says it "protected your PC"
+
+The installer isn't code-signed yet, so SmartScreen warns about it. Click **More info**, then **Run anyway**. Every release is built by GitHub Actions straight from the source, and Sequence checks each update's SHA-256 digest before running it.
+
+## The viewer is black or video won't show
+
+Open Settings (**Ctrl+,** or the gear at the top left) and turn on **compatibility mode**. It draws on the processor instead of the graphics card. It's slower, but it works on any machine.
+
+If the video engine crashes while starting, Sequence switches to compatibility mode by itself and tells you next time it opens. Once you've updated your graphics driver, turn it off again in Settings.
+
+## Playback stutters
+
+- In Project settings, lower **Preview quality**. Auto already steps down when the computer falls behind.
+- Turn on **Use proxies for large videos**. Sequence makes small copies of tall videos in the background for the viewer, and the export still uses the originals.
+- Give the frame cache more memory under Settings.
+
+## Sequence closed before I saved
+
+Open the project again. Its card on the projects screen says "Unsaved changes", and opening it asks whether to restore the autosave or go back to the last save. The undo history comes back too.
+
+Older copies are under **File > Versions and backups**. Every save keeps the previous file as a backup, and **Ctrl+Alt+S** saves a numbered version you can go back to.
+
+## Media is missing
+
+If you moved or renamed files, the clips show as missing. Relink them from the media panel or the File menu and point Sequence at the new location.
+
+## Exports are slow
+
+- Check that **Encoder** is on Auto, so your graphics card's encoder is used when it helps.
+- Try the **Fastest** preset. On edits that leave most of the footage untouched it copies instead of re-encoding.
+- Exports run in the render queue, so you can keep editing while they finish.
+
+## A VST3 plugin doesn't show up
+
+Sequence looks in `C:\Program Files\Common Files\VST3` and `%LOCALAPPDATA%\Programs\Common\VST3`. Make sure the `.vst3` is in one of those, then restart Sequence. Only VST3 is supported, not VST2.
+
+## A Sequence plugin was turned off
+
+A plugin that crashes is turned off so it can't take the editor down. You can turn it back on in **Plugins > Manage plugins**. If it keeps happening, let the plugin's author know.
+
+## Updates
+
+Installed copies check GitHub Releases when they open. You can also check from **Help > Check for updates** (**Ctrl+U**). Click **Update now**, and Sequence downloads the installer, checks it, closes, updates, and opens the new version.
+
+## Where Sequence keeps things
+
+| What | Where |
+|---|---|
+| The app (installer) | `%LOCALAPPDATA%\Programs\Sequence` |
+| New projects | `Documents\Sequence Projects` |
+| Settings, autosaves, backups, templates | `%LOCALAPPDATA%\Sequence` |
+| Plugins | The `plugins` folder next to `Sequence.exe` |
+
+## Still stuck?
+
+[Open an issue](https://github.com/zlpds/Sequence/issues/new). Include your Sequence version (shown next to the update button at the top left), your Windows version, your graphics card, and what you were doing when it went wrong.

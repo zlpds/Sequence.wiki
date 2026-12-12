@@ -1,0 +1,60 @@
+Plugins are .NET 8 class libraries written in C#. They can add:
+
+- **Commands** in the Plugins menu, which can read and edit the timeline
+- **Exporters** for new file formats
+- **Importers** for extra file types
+- **Picture effects** written as HLSL shaders, drawn by the GPU compositor
+- **Sound effects** that run inside the mixer
+
+## Installing a plugin
+
+1. Open **Plugins > Manage plugins** and click **Open plugins folder**.
+2. Copy the plugin's DLL (and any files that came with it) into that folder.
+3. Restart Sequence.
+
+Manage plugins lists every plugin with its version, author and state, and turns them on or off. If a plugin crashes, Sequence turns it off and keeps running.
+
+Plugins run inside Sequence with your permissions, just like any program you install. Only install plugins you trust.
+
+## Writing a plugin
+
+You don't need the Sequence source, only the .NET 8 SDK. The SDK DLL ships with Sequence.
+
+- **[Writing a plugin](https://github.com/zlpds/Sequence/blob/main/docs/PLUGINS.md)** builds a first plugin step by step.
+- **[Plugin API reference](https://github.com/zlpds/Sequence/blob/main/docs/PLUGIN_API.md)** covers everything the SDK offers.
+- **[samples/RoughCutPlugin](https://github.com/zlpds/Sequence/tree/main/samples/RoughCutPlugin)** builds a rough cut from your markers.
+- **[samples/DuotonePlugin](https://github.com/zlpds/Sequence/tree/main/samples/DuotonePlugin)** is a shader effect.
+
+Here's a complete picture effect, to give a sense of the size:
+
+```csharp
+using Sequence.PluginSdk;
+
+public sealed class InvertPlugin : ISequencePlugin
+{
+    public string Name => "Invert";
+    public Version Version => new(1, 0);
+    public Version MinimumApiVersion => new(1, 4);
+
+    public void Initialize(IPluginHost Host) => Host.RegisterEffect(new Invert());
+}
+
+public sealed class Invert : IShaderEffect
+{
+    public string Id => "example.invert";
+    public string DisplayName => "Invert";
+    public EffectTarget Target => EffectTarget.Video;
+    public string Category => "Stylize";
+    public IReadOnlyList<EffectParameter> Parameters { get; } = [new("Mix", "Mix", 0, 1, 1)];
+
+    public string Shader => """
+        float4 Effect(float2 Uv, float4 Color)
+        {
+            float3 Flipped = Color.a - Color.rgb;
+            return float4(lerp(Color.rgb, Flipped, Parameter(0)), Color.a);
+        }
+        """;
+}
+```
+
+The `Mix` parameter becomes a slider in the inspector, and like every slider it can be keyframed.
