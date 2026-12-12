@@ -16,6 +16,8 @@ Manage plugins lists every plugin with its version, author and state, and turns 
 
 Plugins run inside Sequence with your permissions, just like any program you install. Only install plugins you trust.
 
+The bottom of Manage plugins shows the plugin log, with anything plugins have written there and when each one was loaded, unloaded or turned off.
+
 ## Writing a plugin
 
 You don't need the Sequence source, only the .NET 8 SDK. The SDK DLL ships with Sequence.
@@ -24,6 +26,8 @@ You don't need the Sequence source, only the .NET 8 SDK. The SDK DLL ships with 
 - **[Plugin API reference](https://github.com/zlpds/Sequence/blob/main/docs/PLUGIN_API.md)** covers everything the SDK offers.
 - **[samples/RoughCutPlugin](https://github.com/zlpds/Sequence/tree/main/samples/RoughCutPlugin)** builds a rough cut from your markers.
 - **[samples/DuotonePlugin](https://github.com/zlpds/Sequence/tree/main/samples/DuotonePlugin)** is a shader effect.
+
+Sequence is licensed under the [AGPL-3.0](https://github.com/zlpds/Sequence/blob/main/LICENSE). Plugins run in the same process, so a plugin you distribute has to be released under the AGPL-3.0 too.
 
 Here's a complete picture effect, to give a sense of the size:
 
