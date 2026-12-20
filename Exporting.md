@@ -18,7 +18,11 @@ When a stretch of the timeline is just a source clip with nothing on top, Fastes
 
 ## Encoders
 
-**Encoder** set to Auto keeps small renders on the CPU and tests your graphics card's encoder for bigger ones. Sequence supports NVIDIA NVENC, Intel Quick Sync and AMD AMF, and the CPU is always there as a fallback.
+**Encoder** set to Auto picks the fastest option your computer has. It tests the graphics card encoders it finds (NVIDIA NVENC, Intel Quick Sync and AMD AMF) and uses the one on your strongest graphics card. On a desktop with both a graphics card and a processor with built-in graphics, that's the graphics card. Short, small renders (720p or less) stay on the processor when it has eight cores or more, because that's quicker to start.
+
+The render queue shows which encoder each export is using and how fast it's going, as a multiple of real time. If it had to fall back to the processor, it says why. That's useful to include if you report slow exports.
+
+Encoding on the processor leaves two cores free and runs at a lower priority, so the rest of your computer stays usable.
 
 ## Formats
 

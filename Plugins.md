@@ -1,4 +1,4 @@
-Plugins are .NET 8 class libraries written in C#. They can add:
+Plugins are .NET 10 class libraries written in C#. Plugins built for .NET 8 still load without a rebuild. They can add:
 
 - **Commands** in the Plugins menu, which can read and edit the timeline
 - **Exporters** for new file formats
@@ -24,7 +24,7 @@ The bottom of Manage plugins shows the plugin log, with anything plugins have wr
 
 ## Writing a plugin
 
-You don't need the Sequence source, only the .NET 8 SDK. The SDK DLL ships with Sequence.
+You don't need the Sequence source, only the .NET 10 SDK. The SDK DLL ships with Sequence.
 
 - **[Writing a plugin](https://github.com/zlpds/Sequence/blob/main/docs/PLUGINS.md)** builds a first plugin step by step.
 - **[Plugin API reference](https://github.com/zlpds/Sequence/blob/main/docs/PLUGIN_API.md)** covers everything the SDK offers.
