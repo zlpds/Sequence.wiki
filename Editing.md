@@ -20,7 +20,7 @@ Drag along the ruler above the tracks to scrub. The time shows next to the playh
 
 ## Snapping and the magnetic timeline
 
-**N** turns snapping on or off. With it on, clips, trims and the playhead snap to clip edges, markers, the marked range and the playhead. A blue line shows what you've snapped to.
+**N** turns snapping on or off. With it on, clips, trims and the playhead snap to clip edges, markers, the marked range, the playhead and the beats of any music you've run **Find the beats** on (see [Beats](Sound#beats)). A blue line shows what you've snapped to.
 
 - **Edges on the same track pull hardest**, from about twice as far away as anything else, so lining clips up end to end is quick.
 - **No accidental overwrites.** Drop a clip a frame or two over its neighbour and it lines up against it instead of cutting into it. Drag an edge a little past the next clip and it stops at that clip. Bigger overlaps still overwrite, as you'd expect.

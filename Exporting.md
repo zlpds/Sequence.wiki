@@ -26,7 +26,7 @@ Encoding on the processor leaves two cores free and runs at a lower priority, so
 
 ## Formats
 
-Video goes to MP4, MOV or WebM. Sound-only exports go to MP3, WAV, FLAC or OGG. Tick **Also save the sound as a WAV file** to get the mix next to the video from the same render.
+Video goes to MP4, MOV, MKV or WebM, or to a numbered sequence of PNG, TIFF or JPEG images. The codec is set in **Project settings**: H.264, HEVC, AV1, VP9, ProRes 422, ProRes 4444 or DNxHR. ProRes and DNxHR are for handing off to another editor or a colourist and go in a MOV file. DNxHR exports as HQ, or HQX when the project is 10-bit. Tick **Keep transparency** to keep the alpha channel in ProRes 4444, VP9 WebM and PNG or TIFF sequences. Sound-only exports go to MP3, WAV, FLAC or OGG. Tick **Also save the sound as a WAV file** to get the mix next to the video from the same render.
 
 ## The render queue
 

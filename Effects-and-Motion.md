@@ -16,8 +16,9 @@ To reuse a stack of effects, save it as a preset from the same tab, then add the
 - **Detail:** blur, glow, sharpen and grain
 - **Stylize:** vignette, distortion and chromatic aberration
 - **Keying:** chroma key
+- **Repair:** denoise, which smooths grain and sensor noise but keeps edges sharp, and deflicker
 
-**Stabilize** is under Frame on the clip tab and smooths out a shaky shot.
+**Stabilize** is under Frame on the clip tab and smooths out a shaky shot. **Deflicker**, next to it, measures how the brightness jumps from frame to frame (timelapses and footage under some LED lights do this) and adds a Deflicker effect that evens it out. Its correction is keyframed on every frame, so you can see and tweak it in the graph editor.
 
 Plugins can add more effects. See [[Plugins]].
 
