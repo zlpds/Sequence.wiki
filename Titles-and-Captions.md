@@ -18,7 +18,7 @@ The same values are in the inspector as **Size**, **Rotate** and **Position** (*
 
 ![A title's settings in the inspector](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/inspector-text.png)
 
-Each part of the look has its own section in the inspector. Sections with a switch in their heading can be turned on and off without losing their settings.
+The look lives on the title's **Style** tab in the inspector, one section for each part. Sections with a switch in their heading can be turned on and off without losing their settings.
 
 | Section | What it does |
 |---|---|
@@ -91,6 +91,6 @@ Caption titles style and animate like any other title, so the tips under *Editin
 
 ![A caption with the word being said lit up in yellow](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/karaoke.png)
 
-Karaoke captions light up each word as it's said. Tick **Highlight each word** in the transcript window before you add the captions, or turn on **Karaoke** in the inspector for any title. Pick the highlight colour there too.
+Karaoke captions light up each word as it's said. Tick **Highlight each word** in the transcript window before you add the captions, or turn on **Karaoke** on any title's **Style** tab. Pick the highlight colour there too.
 
 Captions made from speech know when each word is said, so the highlight follows the voice. Other titles, and captions whose words you've edited, step through their words evenly over the length of the title. To switch it on for a whole caption track at once, select every clip on the track first (see *Editing lots of titles at once*).

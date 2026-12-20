@@ -3,7 +3,7 @@ Sequence turns speech into text on your own computer. Nothing is uploaded.
 ## Transcribing
 
 1. Select the clips with speech on the timeline. Video with sound and audio clips both work.
-2. Press **Alt+T**, or choose **Timeline > Transcript and captions from speech**. The window tells you what it's about to transcribe.
+2. Press **Alt+T**, or choose **Audio > Transcript and captions from speech**. The window tells you what it's about to transcribe.
 3. Pick a **Model** and a **Language** if you want to, then press **Transcribe selected clips**.
 
 Only the parts of the clips that are on the timeline are transcribed, not the whole source file. To do just part of a clip, mark a range with **I** and **O** first, and only that stretch is transcribed.

@@ -13,7 +13,7 @@ Scrolling over the track names on the left scrolls the tracks up and down. **Ctr
 Drag along the ruler above the tracks to scrub. The time shows next to the playhead while you drag, and the playhead always lands on a whole frame.
 
 - **Snapping:** with snapping on, the playhead snaps to cuts, clip edges and markers. Hold **Alt** to scrub freely.
-- **Sound:** you hear short bursts of sound as you go, like on tape. **Shift+S**, or **Timeline > Hear sound while scrubbing**, turns that off.
+- **Sound:** you hear short bursts of sound as you go, like on tape. **Shift+S**, or **Audio > Hear sound while scrubbing**, turns that off.
 - **Picture:** the viewer keeps up by showing the nearest frame it already has while it decodes the exact one, then sharpens to the exact frame. Scrubbing forwards through footage is the smoothest. Going backwards through video recorded with long gaps between keyframes, such as some phone and camera footage, can lag behind your hand until you stop. For big files, **Use proxies for large videos** in Project settings helps here too, because proxies have a keyframe every half second.
 
 **Left** and **Right** step a frame at a time, and **J**, **K** and **L** shuttle backwards and forwards.
@@ -63,12 +63,12 @@ On the timeline, **I** and **O** mark a range. **;** lifts it and leaves a gap, 
 
 ## Multicam
 
-Select clips of the same scene from different cameras, line them up with **Timeline > Sync selected clips by sound** if they need it, then use **Timeline > Make a multicam clip from the selection**. Press **Shift+4** to see every angle in the viewer, then press **1** to **9**, even while it plays, to cut to an angle. **Alt** and a number switches the current shot without cutting.
+Select clips of the same scene from different cameras, line them up with **Audio > Sync selected clips by sound** if they need it, then use **Timeline > Make a multicam clip from the selection**. Press **Shift+4** to see every angle in the viewer, then press **1** to **9**, even while it plays, to cut to an angle. **Alt** and a number switches the current shot without cutting.
 
 ## Footage that's already been edited
 
-- **Timeline > Cut at scene changes** splits a flattened video back into its shots.
-- **Timeline > Render in place** renders a heavy clip, with its effects, into a new file so it plays smoothly. **Restore the original** brings the clip back.
+- **Clip > Cut at scene changes** splits a flattened video back into its shots.
+- **Clip > Render in place** renders a heavy clip, with its effects, into a new file so it plays smoothly. **Restore the original** brings the clip back.
 - **View > Smart render cache** keeps heavy parts of the timeline rendered in the background.
 
 ## Bigger projects

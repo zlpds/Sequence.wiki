@@ -53,7 +53,7 @@ Drag a clip from the media panel onto the timeline. Video with sound lands as a 
 | Add a title | **Ctrl+T** |
 | Undo | **Ctrl+Z** |
 
-Select a clip and the inspector on the right shows its settings in three tabs: the clip itself, its **Effects**, and **Animate** for keyframes. Click the diamond next to any slider to keyframe it.
+Select a clip and the inspector on the right shows its settings in tabs: the clip itself, its **Effects**, and **Animate** for keyframes. Titles add a **Style** tab and audio clips a **Mix** tab. Click the diamond next to any slider to keyframe it.
 
 The **Effects** tab next to **Media** lists every effect, transition and text animation. Drag one onto a clip, or select clips and double-click it.
 

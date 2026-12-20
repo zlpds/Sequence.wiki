@@ -28,7 +28,7 @@ Most of what you know carries straight over. This page maps the names and places
 | Nest | **Alt+G**, a compound clip |
 | Essential Graphics | Titles, shapes and templates in the inspector |
 | Lumetri | The Color effect, LUTs and the Gallery in the **Effects** tab, plus scopes (**Ctrl+Shift+W**) |
-| Essential Sound | **Cleanup** in an audio clip's inspector: voice isolation, dialogue levelling, a noise gate |
+| Essential Sound | **Cleanup** on an audio clip's **Mix** tab in the inspector: voice isolation, dialogue levelling, a noise gate |
 | Media Encoder queue | The render queue (**File > Render queue**) |
 
 ## From DaVinci Resolve

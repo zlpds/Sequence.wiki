@@ -1,4 +1,4 @@
-Select a clip and the inspector on the right has three tabs: the clip's own settings, **Effects** and **Animate**. Every effect is drawn by the same GPU compositor in the viewer and in the export.
+Select a clip and the inspector on the right has tabs for the clip's own settings, **Effects** and **Animate**. Titles also get a **Style** tab for outline, fill, spacing, shadow, background and karaoke, and audio clips a **Mix** tab for EQ, cleanup, compression, limiting and room. Every effect is drawn by the same GPU compositor in the viewer and in the export.
 
 ## The effects library
 
