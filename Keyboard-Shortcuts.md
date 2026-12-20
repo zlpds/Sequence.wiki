@@ -1,3 +1,11 @@
+Press **F1** in Sequence (or **Help > Keyboard shortcut sheet**) to see every key on one page. It follows whichever layout you're using, and **Save as image** saves it to print or keep beside your screen.
+
+[![The Sequence keyboard shortcut sheet](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/shortcuts-sequence.png)](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/shortcuts-sequence.png)
+
+Coming from another editor? Here's the same sheet for the [Premiere Pro layout](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/shortcuts-premiere-pro.png) and the [DaVinci Resolve layout](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/shortcuts-davinci-resolve.png). Switch to either one in **Edit > Keyboard shortcuts**.
+
+## Every shortcut
+
 This is the default Sequence layout. Edit > Keyboard shortcuts (**Ctrl+Alt+K**) rebinds any of them or switches to a Premiere Pro or DaVinci Resolve layout, and **Ctrl+Shift+P** finds any command by name.
 
 | Keys | Action |

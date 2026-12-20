@@ -1,3 +1,5 @@
+![The timeline](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/timeline.png)
+
 ## The timeline
 
 Video tracks stack upward, with the top track drawn over the ones below. Audio tracks sit underneath. Each track can be locked, hidden or muted, and tracks can be grouped.

@@ -4,6 +4,8 @@ Select a clip and the inspector on the right has three tabs: the clip's own sett
 
 The **Effects** tab next to **Media** lists every picture effect, transition, text animation and sound effect, grouped and searchable. Drag one onto a clip on the timeline, or select clips and double-click it. Dropping onto a selected clip adds it to the whole selection, and one **Ctrl+Z** takes it off again.
 
+![The effects library](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/effects-library.png)
+
 ## Effects on a clip
 
 Select a clip and click **Effects** in the inspector, then **Add effect**. Effects stack top to bottom, and each one can be switched off or folded away. Right-click a slider to reset it.

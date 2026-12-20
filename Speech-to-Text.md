@@ -16,6 +16,8 @@ Transcribing the same clip again replaces its old text.
 
 ## Checking and editing the lines
 
+![The transcript as timed lines](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/transcript.png)
+
 The **Lines** tab lists the transcript as caption lines, each with its start and end time.
 
 - **Click a time** to jump the playhead there.

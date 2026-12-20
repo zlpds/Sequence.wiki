@@ -8,6 +8,8 @@ The installer isn't code-signed yet, so Windows SmartScreen may say it "protecte
 
 If you'd rather not install anything, the release also has a portable ZIP. Unzip it anywhere and run `Sequence.exe`.
 
+![The welcome window](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/welcome.png)
+
 The first time Sequence opens it asks two things. It can run a ten-second playback test that picks preview settings to suit your computer, and it can switch the keyboard shortcuts to Premiere Pro's or DaVinci Resolve's. **Help > Set up playback and shortcuts** brings it back.
 
 Sequence needs Windows 10 or 11 on x64. Any graphics card with Direct3D 11 works, and NVIDIA, Intel and AMD cards also get hardware decoding and encoding.
@@ -17,6 +19,20 @@ Sequence needs Windows 10 or 11 on x64. Any graphics card with Direct3D 11 works
 Sequence opens on the projects screen. Click **New project**, give it a name and pick a frame shape: widescreen 1080p, vertical short, portrait 4:5, square, 4K or cinema. Click **Create project** and it's saved right away in `Documents\Sequence Projects`.
 
 You can change the frame shape later from the viewer, and the frame rate and everything else from the sliders next to the project name in the title bar.
+
+## Find your way around
+
+![A tour of the editor](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/editor-tour.png)
+
+1. **Media and Effects.** Your clips, and every effect, transition and text animation, ready to drag onto the timeline.
+2. **Viewer.** Plays the timeline. Select something and drag it to move it, a corner to resize it, or the round handle to rotate it.
+3. **Inspector.** Every setting for whatever you've selected, with ◇ buttons to animate them.
+4. **Timeline.** Your tracks, clips, captions and markers. Drag the ruler at the top to scrub.
+5. **Mixer.** A fader, pan, mute and solo for each audio track.
+6. **Export.** Opens the export settings.
+7. **Status bar.** What just happened, and while an export runs, how far along it is and about how long is left.
+
+Press **F1** at any time for the keyboard shortcut sheet.
 
 ## Bring in footage
 

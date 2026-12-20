@@ -16,6 +16,8 @@ The same values are in the inspector as **Size**, **Rotate** and **Position** (*
 
 ## Styling
 
+![A title's settings in the inspector](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/inspector-text.png)
+
 Each part of the look has its own section in the inspector. Sections with a switch in their heading can be turned on and off without losing their settings.
 
 | Section | What it does |
@@ -32,6 +34,8 @@ Each part of the look has its own section in the inspector. Sections with a swit
 Titles can animate in at the start of the clip and out at the end, a character, word or line at a time.
 
 The easiest way is the **Effects** tab next to **Media**: open **Text animations** and drag one onto a title, or select titles and double-click it.
+
+![The effects library](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/effects-library.png)
 
 | Animation | Looks like |
 |---|---|

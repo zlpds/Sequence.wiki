@@ -2,11 +2,14 @@ Sequence is a local-first video and audio editor for Windows. There are no accou
 
 ![The Sequence editor](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/editor.png)
 
+New here? [[Getting Started]] takes you from install to export, and the [[Keyboard Shortcuts]] sheet shows every key on one page. Press **F1** in Sequence to open it.
+
 **[Download the latest installer](https://github.com/zlpds/Sequence/releases/latest/download/SequenceSetup.exe)** · [All releases](https://github.com/zlpds/Sequence/releases)
 
 ## Using Sequence
 
-- [[Getting Started]]: install, make a project, cut it, export it
+- [[Getting Started]]: install, find your way around, cut a video and export it
+- [[Coming From Another Editor]]: where CapCut, Premiere Pro and DaVinci Resolve features live in Sequence
 - [[Editing]]: the timeline, snapping, trims, multicam and the professional edits
 - [[Titles and Captions]]: styling, text animations and their timing, editing many titles at once, subtitles
 - [[Effects and Motion]]: the effects library, transitions, color, masks and keyframes
@@ -15,6 +18,7 @@ Sequence is a local-first video and audio editor for Windows. There are no accou
 - [[Exporting]]: presets, hardware encoding, the render queue and vertical shorts
 - [[Keyboard Shortcuts]]
 - [[Troubleshooting]]
+- [[FAQ]]
 
 ## Extending Sequence
 

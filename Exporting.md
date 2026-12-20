@@ -30,6 +30,10 @@ Video goes to MP4, MOV or WebM. Sound-only exports go to MP3, WAV, FLAC or OGG. 
 
 ## The render queue
 
+While an export runs, the bottom of the window shows how far along it is, which encoder it's using and how fast it's going, and roughly how long is left:
+
+![Export progress in the status bar](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/export-progress.png)
+
 Every export goes into the render queue (File > Render queue). It keeps going while you edit, and even after you close the project. Exports can be paused or cancelled, and anything that was interrupted when Sequence closed starts again next time it opens.
 
 ## Exporting part of a project

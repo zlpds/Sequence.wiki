@@ -2,6 +2,7 @@
 
 **Using Sequence**
 - [[Getting Started]]
+- [[Coming From Another Editor]]
 - [[Editing]]
 - [[Titles and Captions]]
 - [[Effects and Motion]]
@@ -10,6 +11,7 @@
 - [[Exporting]]
 - [[Keyboard Shortcuts]]
 - [[Troubleshooting]]
+- [[FAQ]]
 
 **Extending**
 - [[Plugins]]
