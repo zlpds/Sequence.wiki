@@ -6,6 +6,16 @@ Video with sound lands as a linked pair. Moving or trimming one half moves the o
 
 Scrolling over the track names on the left scrolls the tracks up and down. **Ctrl**+wheel zooms.
 
+## Scrubbing
+
+Drag along the ruler above the tracks to scrub. The time shows next to the playhead while you drag, and the playhead always lands on a whole frame.
+
+- **Snapping:** with snapping on, the playhead snaps to cuts, clip edges and markers. Hold **Alt** to scrub freely.
+- **Sound:** you hear short bursts of sound as you go, like on tape. **Shift+S**, or **Timeline > Hear sound while scrubbing**, turns that off.
+- **Picture:** the viewer keeps up by showing the nearest frame it already has while it decodes the exact one, then sharpens to the exact frame. Scrubbing forwards through footage is the smoothest. Going backwards through video recorded with long gaps between keyframes, such as some phone and camera footage, can lag behind your hand until you stop. For big files, **Use proxies for large videos** in Project settings helps here too, because proxies have a keyframe every half second.
+
+**Left** and **Right** step a frame at a time, and **J**, **K** and **L** shuttle backwards and forwards.
+
 ## Snapping and the magnetic timeline
 
 **N** turns snapping on or off. With it on, clips, trims and the playhead snap to clip edges, markers, the marked range and the playhead. A blue line shows what you've snapped to.
