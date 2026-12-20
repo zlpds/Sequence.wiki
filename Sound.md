@@ -24,6 +24,22 @@ VST3 effects show up in the same list. Sequence looks for them in the two standa
 
 Each VST3 plugin runs in its own process, so if one crashes it doesn't take Sequence down with it.
 
+## Cleaning up voices
+
+Select an audio clip and open **Cleanup** in the inspector:
+
+- **Isolate the voice** takes out music, wind, traffic and room noise and keeps the voice. It runs once in the background, then plays straight from the result.
+- **Level the dialogue** brings quiet and loud lines to the same level, slowly enough that it doesn't pump.
+- High-pass, low-pass and a noise gate are there too.
+
+**Level** has **Level to -16 LUFS**, which measures the selected clips and sets their volume to match. **Timeline > Level selected clips to -16 LUFS** does the same.
+
+If Isolate the voice says it isn't installed, add it from **Plugins > Manage plugins > Built in**.
+
+## Ducking music under speech
+
+Right-click a music track's name and tick **Duck under the other tracks**. The music turns down whenever another track has sound, by the amount under **Duck by**.
+
 ## Volume and fades
 
 Volume can be drawn as an envelope right on the clip. **Ctrl**+click the line to add a point, drag a point to move it, and double-click a point to remove it. Each fade can pick its own curve.
@@ -37,6 +53,10 @@ Export settings have **Loudness on export**. -14 LUFS suits YouTube and most str
 ## Voiceover
 
 **Ctrl+Shift+R** records from your microphone onto a new track, starting at the playhead.
+
+For ADR, mark the line with **I** and **O** and press **Ctrl+Alt+R**. Each take lands on an ADR track over the line, and earlier takes are kept in the **ADR takes** bin.
+
+To flatten a track, right-click its name and choose **Bounce to a new track**.
 
 ## Syncing cameras
 

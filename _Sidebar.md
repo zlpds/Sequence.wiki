@@ -3,14 +3,17 @@
 **Using Sequence**
 - [[Getting Started]]
 - [[Editing]]
+- [[Titles and Captions]]
 - [[Effects and Motion]]
 - [[Sound]]
+- [[Speech to Text]]
 - [[Exporting]]
 - [[Keyboard Shortcuts]]
 - [[Troubleshooting]]
 
 **Extending**
 - [[Plugins]]
+- [[AI App Connector]]
 - [[Command Line and Scripts]]
 
 **Links**

@@ -2,11 +2,13 @@ This takes you from a fresh install to an exported video in about ten minutes.
 
 ## Install
 
-Download [SequenceSetup.exe](https://github.com/zlpds/Sequence/releases/latest/download/SequenceSetup.exe) from the latest release and run it. It installs to `%LOCALAPPDATA%\Programs\Sequence` for your user only, so it doesn't ask for admin rights. It adds a Start menu entry and offers a desktop shortcut.
+Download [SequenceSetup.exe](https://github.com/zlpds/Sequence/releases/latest/download/SequenceSetup.exe) from the latest release and run it. It installs to `%LOCALAPPDATA%\Programs\Sequence` for your user only, so it doesn't ask for admin rights. It adds a Start menu entry and asks what else to install: the AI app connector, voice isolation, speech to text (a 69 MB download) and a desktop shortcut. Everything starts ticked, and **Plugins > Manage plugins** adds or removes any of them later. Updates keep whatever you chose.
 
 The installer isn't code-signed yet, so Windows SmartScreen may say it "protected your PC". Click **More info**, then **Run anyway**.
 
 If you'd rather not install anything, the release also has a portable ZIP. Unzip it anywhere and run `Sequence.exe`.
+
+The first time Sequence opens it asks two things. It can run a ten-second playback test that picks preview settings to suit your computer, and it can switch the keyboard shortcuts to Premiere Pro's or DaVinci Resolve's. **Help > Set up playback and shortcuts** brings it back.
 
 Sequence needs Windows 10 or 11 on x64. Any graphics card with Direct3D 11 works, and NVIDIA, Intel and AMD cards also get hardware decoding and encoding.
 
@@ -37,11 +39,15 @@ Drag a clip from the media panel onto the timeline. Video with sound lands as a 
 
 Select a clip and the inspector on the right shows its settings in three tabs: the clip itself, its **Effects**, and **Animate** for keyframes. Click the diamond next to any slider to keyframe it.
 
+The **Effects** tab next to **Media** lists every effect, transition and text animation. Drag one onto a clip, or select clips and double-click it.
+
 Press **Ctrl+Shift+P** to find any command by name, and **Ctrl+Alt+K** to change the keys. If you're coming from Premiere Pro or DaVinci Resolve, the shortcuts window can switch to their layout. The full default list is on [[Keyboard Shortcuts]].
 
 ## Save
 
 Press **Ctrl+S**. Sequence also autosaves every 30 seconds to a separate copy, so if it ever closes before you save, the project's card says "Unsaved changes" and you can restore it. **Ctrl+Alt+S** saves a numbered version alongside the original.
+
+The **X** in the corner takes you from the editor back to your projects, asking about unsaved changes first. Click it again there, or use **File > Exit**, to quit.
 
 ## Export
 

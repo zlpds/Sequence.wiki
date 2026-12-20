@@ -2,6 +2,14 @@
 
 The installer isn't code-signed yet, so SmartScreen warns about it. Click **More info**, then **Run anyway**. Every release is built by GitHub Actions straight from the source, and Sequence checks each update's SHA-256 digest before running it.
 
+## Sequence crashed or showed an error
+
+If Sequence hits an error it keeps running when it can, saves a recovery copy of your project and offers to send a crash report. If it closes outright, it offers the report the next time it opens.
+
+The report holds the error, the last few things you did and, if you leave the box ticked, your Windows version, processor, memory and graphics card. Click **See exactly what gets sent** to read it first. It goes to Sequence's GitHub issues without your name and without signing in.
+
+**Help > Report a crash or problem** sends one at any time. The logs are in `%LOCALAPPDATA%\Sequence\Crashes`.
+
 ## The viewer is black or video won't show
 
 Open Settings (**Ctrl+,** or the gear at the top left) and turn on **compatibility mode**. It draws on the processor instead of the graphics card. It's slower, but it works on any machine.
@@ -10,6 +18,7 @@ If the video engine crashes while starting, Sequence switches to compatibility m
 
 ## Playback stutters
 
+- Run **Help > Set up playback and shortcuts** and tick the playback test. It times your computer and picks preview settings for new projects.
 - In Project settings, lower **Preview quality**. Auto already steps down when the computer falls behind.
 - Turn on **Use proxies for large videos**. Sequence makes small copies of tall videos in the background for the viewer, and the export still uses the originals.
 - Give the frame cache more memory under Settings.
@@ -37,6 +46,10 @@ Sequence looks in `C:\Program Files\Common Files\VST3` and `%LOCALAPPDATA%\Progr
 ## A Sequence plugin was turned off
 
 A plugin that crashes is turned off so it can't take the editor down. You can turn it back on in **Plugins > Manage plugins**. If it keeps happening, let the plugin's author know.
+
+## My Discord status
+
+Sequence shows what you're doing in Discord, such as "Editing a project". Project names stay out of it unless you tick **Include the project name** under **Settings > Discord**, and the first box there turns the status off.
 
 ## Updates
 

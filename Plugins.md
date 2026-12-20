@@ -6,6 +6,10 @@ Plugins are .NET 8 class libraries written in C#. They can add:
 - **Picture effects** written as HLSL shaders, drawn by the GPU compositor
 - **Sound effects** that run inside the mixer
 
+## Built-in extras
+
+**Plugins > Manage plugins** has a **Built in** section for the parts of Sequence you can leave out to keep it light: the [[AI App Connector]], voice isolation and speech to text. Each shows its size and has an **Install** or **Remove** button. They're all installed unless you unticked them in the installer.
+
 ## Installing a plugin
 
 1. Open **Plugins > Manage plugins** and click **Open plugins folder**.

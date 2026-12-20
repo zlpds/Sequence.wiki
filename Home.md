@@ -7,16 +7,19 @@ Sequence is a local-first video and audio editor for Windows. There are no accou
 ## Using Sequence
 
 - [[Getting Started]]: install, make a project, cut it, export it
-- [[Editing]]: the timeline, trims and the professional edits
-- [[Effects and Motion]]: color, masks, keyframes, text and captions
-- [[Sound]]: the mixer, audio effects, VST3 and loudness
+- [[Editing]]: the timeline, snapping, trims, multicam and the professional edits
+- [[Titles and Captions]]: styling, text animations and their timing, editing many titles at once, subtitles
+- [[Effects and Motion]]: the effects library, transitions, color, masks and keyframes
+- [[Sound]]: the mixer, ducking, voice isolation, audio effects, VST3 and loudness
+- [[Speech to Text]]: transcripts, cutting by deleting words and automatic captions
 - [[Exporting]]: presets, hardware encoding, the render queue and vertical shorts
 - [[Keyboard Shortcuts]]
 - [[Troubleshooting]]
 
 ## Extending Sequence
 
-- [[Plugins]]: commands, exporters, shader effects and audio effects in C#
+- [[Plugins]]: built-in extras, and commands, exporters, shader effects and audio effects in C#
+- [[AI App Connector]]: let ChatGPT, Claude or Codex work in your open project
 - [[Command Line and Scripts]]: batch export and C# scripts
 
 ## Contributing
