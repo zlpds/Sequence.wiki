@@ -41,6 +41,10 @@ If you moved or renamed files, the clips show as missing. Relink them from the m
 - 4K and HEVC sources take longer than 1080p H.264, because they're read on the graphics card while it's also encoding. Proxies don't change this, since exports always use the original files.
 - Exports run in the render queue, so you can keep editing while they finish.
 
+## Laptops with two graphics cards
+
+Most gaming laptops have a small graphics chip built into the processor and a faster separate card. Sequence asks Windows for the fast one. To change that, open Settings and set **Graphics card** to **Power saving** (longer battery life, slower playback and exports) or **Let Windows decide** (follows Windows' own Graphics settings page). The line under the box names the card Sequence is using now. The change applies the next time Sequence starts.
+
 ## A VST3 plugin doesn't show up
 
 Sequence looks in `C:\Program Files\Common Files\VST3` and `%LOCALAPPDATA%\Programs\Common\VST3`. Make sure the `.vst3` is in one of those, then restart Sequence. Only VST3 is supported, not VST2.
