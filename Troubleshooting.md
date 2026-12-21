@@ -37,6 +37,8 @@ If you moved or renamed files, the clips show as missing. Relink them from the m
 
 - Check that **Encoder** is on Auto, so your graphics card's encoder is used when it helps.
 - Try the **Fastest** preset. On edits that leave most of the footage untouched it copies instead of re-encoding.
+- Look at the encoder named in the render queue. If it says no graphics card encoder worked, update your graphics driver. The reason is shown next to it.
+- 4K and HEVC sources take longer than 1080p H.264, because they're read on the graphics card while it's also encoding. Proxies don't change this, since exports always use the original files.
 - Exports run in the render queue, so you can keep editing while they finish.
 
 ## A VST3 plugin doesn't show up

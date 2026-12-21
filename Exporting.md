@@ -22,6 +22,8 @@ When a stretch of the timeline is just a source clip with nothing on top, Fastes
 
 The render queue shows which encoder each export is using and how fast it's going, as a multiple of real time. If it had to fall back to the processor, it says why. That's useful to include if you report slow exports.
 
+Sequence also splits the work so neither half of your computer sits idle. When the graphics card is doing the encoding, ordinary H.264 footage up to 1080p is read on the processor, which is quicker than making the card do both jobs. On a laptop with an RTX 3070 Ti that took a 1080p test export from 6.7 seconds to 4.1. Heavier footage, such as 4K or HEVC, is still read on the graphics card, and so is everything when the processor is encoding or has fewer than eight cores.
+
 Encoding on the processor leaves two cores free and runs at a lower priority, so the rest of your computer stays usable.
 
 ## Formats

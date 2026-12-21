@@ -26,6 +26,10 @@ Press **F1** for the shortcut sheet. **Ctrl+Shift+P** finds any command by name,
 
 Yes. Untick the extras you don't need when you install, or remove them later in **Plugins > Manage plugins > Built in**. Speech to text is the biggest, at 69 MB.
 
+## How do I get the quickest export?
+
+Leave **Encoder** on Auto and pick the **Fastest** preset when most of the edit is plain cuts, since untouched footage is copied instead of re-encoded. For anything with effects, a graphics card encoder is usually quickest, and Sequence reads 1080p H.264 footage on the processor at the same time so the two don't queue behind each other. The render queue shows the speed as a multiple of real time. More in [[Exporting]].
+
 ## Can AI apps edit my projects?
 
 Only if you connect one. Sequence has no AI built in, but the [[AI App Connector]] lets ChatGPT, Claude or Codex work in your open project when you ask them to.
