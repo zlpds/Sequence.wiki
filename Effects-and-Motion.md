@@ -48,7 +48,7 @@ Projects can be graded and exported in Rec. 2020 with PQ or HLG at 10 bits. Pick
 
 Anything with a number can be keyframed. Click the diamond next to a slider to add a key at the playhead, move the playhead, and change the value.
 
-The graph editor (**Shift+F3**) shows the keys as curves. Pick Linear, Smooth, Bezier or Hold, and drag the handles to shape the easing.
+The graph editor (**Shift+F3**) shows the keys as curves. Pick Linear, Smooth, Bezier or Hold, and drag the handles to shape the easing. [[Keyframing]] and [[Graph Editor]] go through both step by step.
 
 ![The graph editor](https://raw.githubusercontent.com/zlpds/Sequence/main/docs/images/graph-editor.png)
 

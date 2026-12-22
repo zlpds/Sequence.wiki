@@ -15,7 +15,7 @@ Most of what you know carries straight over. This page maps the names and places
 | Auto captions | **Alt+T**, Transcribe selected clips, then **Add to video as captions**. See [[Speech to Text]] |
 | Main track magnet | **Alt+M**, the magnetic timeline |
 | Snapping | **N**. Clips on the same track pull together from further away than anything else |
-| Keyframes | The ◇ next to any setting in the inspector |
+| Keyframes | The ◇ next to any setting in the inspector. See [[Keyframing]] |
 | Canvas ratio | Click the frame size above the viewer |
 | Export | **Ctrl+M**, or **Export** at the top right |
 

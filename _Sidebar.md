@@ -6,6 +6,8 @@
 - [[Editing]]
 - [[Titles and Captions]]
 - [[Effects and Motion]]
+- [[Keyframing]]
+- [[Graph Editor]]
 - [[Sound]]
 - [[Speech to Text]]
 - [[Exporting]]

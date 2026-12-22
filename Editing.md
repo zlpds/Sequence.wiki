@@ -12,7 +12,7 @@ Scrolling over the track names on the left scrolls the tracks up and down. **Ctr
 
 Drag along the ruler above the tracks to scrub. The time shows next to the playhead while you drag, and the playhead always lands on a whole frame.
 
-- **Snapping:** with snapping on, the playhead snaps to cuts, clip edges and markers. Hold **Alt** to scrub freely.
+- **Snapping:** with snapping on, the playhead snaps to cuts, clip edges, keyframes and markers. Hold **Alt** to scrub freely.
 - **Sound:** you hear short bursts of sound as you go, like on tape. **Shift+S**, or **Audio > Hear sound while scrubbing**, turns that off.
 - **Picture:** the viewer keeps up by showing the nearest frame it already has while it decodes the exact one, then sharpens to the exact frame. Scrubbing forwards through footage is the smoothest. Going backwards through video recorded with long gaps between keyframes, such as some phone and camera footage, can lag behind your hand until you stop. For big files, **Use proxies for large videos** in Project settings helps here too, because proxies have a keyframe every half second.
 
@@ -20,7 +20,7 @@ Drag along the ruler above the tracks to scrub. The time shows next to the playh
 
 ## Snapping and the magnetic timeline
 
-**N** turns snapping on or off. With it on, clips, trims and the playhead snap to clip edges, markers, the marked range, the playhead and the beats of any music you've run **Find the beats** on (see [Beats](Sound#beats)). A blue line shows what you've snapped to.
+**N** turns snapping on or off. With it on, clips, trims and the playhead snap to clip edges, keyframes, markers, the marked range, the playhead and the beats of any music you've run **Find the beats** on (see [Beats](Sound#beats)). A blue line shows what you've snapped to.
 
 - **Edges on the same track pull hardest**, from about twice as far away as anything else, so lining clips up end to end is quick.
 - **No accidental overwrites.** Drop a clip a frame or two over its neighbour and it lines up against it instead of cutting into it. Drag an edge a little past the next clip and it stops at that clip. Bigger overlaps still overwrite, as you'd expect.

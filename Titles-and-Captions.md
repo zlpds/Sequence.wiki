@@ -62,7 +62,7 @@ Open **Animate text** in the title's inspector:
 
 The in animation starts when the clip starts, and the out animation finishes when the clip ends, both over the same **Over** time. To start later, move or trim the clip.
 
-For anything else, every number on a title can be keyframed. See [[Effects and Motion]].
+For anything else, every number on a title can be keyframed. See [[Keyframing]].
 
 ## Editing lots of titles at once
 

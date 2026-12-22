@@ -13,6 +13,8 @@ New here? [[Getting Started]] takes you from install to export, and the [[Keyboa
 - [[Editing]]: the timeline, snapping, trims, multicam and the professional edits
 - [[Titles and Captions]]: styling, text animations and their timing, editing many titles at once, subtitles
 - [[Effects and Motion]]: the effects library, transitions, color, masks and keyframes
+- [[Keyframing]]: animate zoom, position and anything else, with easing and recipes
+- [[Graph Editor]]: shape how a move speeds up and slows down
 - [[Sound]]: the mixer, ducking, voice isolation, audio effects, VST3 and loudness
 - [[Speech to Text]]: transcripts, cutting by deleting words and automatic captions
 - [[Exporting]]: presets, hardware encoding, the render queue and vertical shorts
